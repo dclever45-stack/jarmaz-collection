@@ -1,0 +1,844 @@
+[
+  {
+    "slug": "noor-open-front-abaya",
+    "name": "Noor Open-Front Abaya",
+    "tagline": "The everyday crepe layer you will reach for daily",
+    "category": "abaya",
+    "gender": "female",
+    "price": 32000,
+    "compareAtPrice": 38000,
+    "image": "/images/p-noor-abaya.jpg",
+    "gallery": [
+      "/images/p-noor-abaya.jpg",
+      "/images/category-abaya.jpg",
+      "/images/hero.jpg"
+    ],
+    "colors": [
+      "Midnight Black",
+      "Slate Grey"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "badge": "Bestseller",
+    "fabric": "Premium Japanese crepe, 240gsm",
+    "care": "Gentle machine wash cold, hang dry, cool iron on reverse.",
+    "description": "Our most requested silhouette. The Noor falls in a clean A-line from the shoulder, with a wide sleeve that moves with you and an open front that layers beautifully over a matching inner slip. Light enough for Kano heat, structured enough for the office and the masjid.",
+    "details": [
+      "Open front with hidden inner tie closure",
+      "Wide bishop sleeves with button cuff",
+      "Matching crepe inner slip included",
+      "Side pockets deep enough for a phone",
+      "Fits true to size — size up for a looser drape"
+    ],
+    "isFeatured": true,
+    "sortOrder": 1
+  },
+  {
+    "slug": "zaynab-embroidered-abaya",
+    "name": "Zaynab Embroidered Abaya",
+    "tagline": "Gold zari embroidery, stitched by hand over three days",
+    "category": "abaya",
+    "gender": "female",
+    "price": 58000,
+    "compareAtPrice": null,
+    "image": "/images/p-zaynab-abaya.jpg",
+    "gallery": [
+      "/images/p-zaynab-abaya.jpg",
+      "/images/category-abaya.jpg"
+    ],
+    "colors": [
+      "Bottle Green",
+      "Deep Maroon"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "badge": "Hand-finished",
+    "fabric": "Turkish nida with metallic zari thread",
+    "care": "Dry clean only. Store flat away from direct light.",
+    "description": "A celebration piece. Bottle-green nida is embroidered along the sleeve cuff, hem and neckline with gold zari in a pattern our lead tailor drew from Kano's traditional cap motifs. Every Zaynab is signed on the inner label by the artisan who finished it.",
+    "details": [
+      "Hand embroidery: approx. 30 hours per piece",
+      "Closed front with concealed snap placket",
+      "Fully lined bodice, unlined skirt for airflow",
+      "Made to order — allow 7 days before dispatch",
+      "Ships in a reusable cotton garment bag"
+    ],
+    "isFeatured": true,
+    "sortOrder": 2
+  },
+  {
+    "slug": "umar-mens-abaya-jubba",
+    "name": "Umar Men's Abaya Jubba",
+    "tagline": "Full-length men's abaya with a standing collar",
+    "category": "abaya",
+    "gender": "male",
+    "price": 42000,
+    "compareAtPrice": null,
+    "image": "https://images.pexels.com/photos/7129588/pexels-photo-7129588.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/7129588/pexels-photo-7129588.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "White",
+      "Navy"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": "Bestseller",
+    "fabric": "Egyptian cotton poplin, double-stitched",
+    "care": "Machine wash warm, line dry, hot iron while damp.",
+    "description": "The men's abaya our older customers ask for by name: a straight fall from the shoulder, a standing collar, and no ornament beyond a slim embroidered placket. Worn for Jumu'ah, for the two Eids, and by many of our customers every single day.",
+    "details": [
+      "Standing collar with concealed button",
+      "Straight cut, no taper at the hem",
+      "Reinforced placket — will not gape",
+      "Side slits for sitting on the floor",
+      "Matching cap available on request"
+    ],
+    "isFeatured": true,
+    "sortOrder": 3
+  },
+  {
+    "slug": "salma-ladies-jalamia",
+    "name": "Salma Ladies Jalamia",
+    "tagline": "Embroidered kaftan cut for sisters, not borrowed from the men's block",
+    "category": "jalamia",
+    "gender": "female",
+    "price": 36000,
+    "compareAtPrice": 42000,
+    "image": "https://images.pexels.com/photos/37577274/pexels-photo-37577274.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/37577274/pexels-photo-37577274.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "Ivory",
+      "Emerald"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56"
+    ],
+    "badge": "New arrival",
+    "fabric": "Cotton-silk blend with hand-guided embroidery",
+    "care": "Hand wash cold, hang dry in shade, cool iron on reverse.",
+    "description": "Our answer to the sisters who kept asking for the same dignity as the men's jalamia but cut for a woman's shoulder and hip. The neckline sits higher, the sleeve is fuller, and the embroidery runs down the placket rather than the chest.",
+    "details": [
+      "Drafted on a women's block — narrower shoulder, fuller sleeve",
+      "Embroidered placket, tone on tone",
+      "Side zip from waist to hem",
+      "Pairs with a matching headscarf (sold separately)",
+      "Great for halaqas, walima and Eid mornings"
+    ],
+    "isFeatured": true,
+    "sortOrder": 4
+  },
+  {
+    "slug": "tariq-classic-jalamia",
+    "name": "Tariq Classic Jalamia",
+    "tagline": "Crisp white kaftan, gold collar detail",
+    "category": "jalamia",
+    "gender": "male",
+    "price": 28000,
+    "compareAtPrice": 33000,
+    "image": "/images/p-tariq-jalamia.jpg",
+    "gallery": [
+      "/images/p-tariq-jalamia.jpg",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "Pearl White",
+      "Cream"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": "Bestseller",
+    "fabric": "Egyptian cotton poplin",
+    "care": "Machine wash warm, line dry, hot iron while damp.",
+    "description": "The jalamia every man needs first. Egyptian cotton poplin holds its shape through a full day of Jumu'ah, has real opacity under sunlight, and is finished with a slim gold collar band that reads as elegant rather than loud.",
+    "details": [
+      "Slim gold-embroidered collar band",
+      "Side slits for easy movement",
+      "Matching zanna cap available",
+      "Reinforced button placket",
+      "Hem falls to the ankle"
+    ],
+    "isFeatured": true,
+    "sortOrder": 5
+  },
+  {
+    "slug": "saif-two-piece-jalamia",
+    "name": "Saif Two-Piece Jalamia",
+    "tagline": "Top and wide trousers in breathable sand",
+    "category": "jalamia",
+    "gender": "male",
+    "price": 34000,
+    "compareAtPrice": null,
+    "image": "/images/p-saif-jalamia.jpg",
+    "gallery": [
+      "/images/p-saif-jalamia.jpg",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "Sand",
+      "Stone"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": "New arrival",
+    "fabric": "Linen-cotton suiting",
+    "care": "Machine wash cold, hang dry, warm iron.",
+    "description": "A two-piece set: embroidered chest panel on the top, wide-cut trousers with a drawstring waist underneath. Breathable linen-cotton means you stay cool through a long walima afternoon.",
+    "details": [
+      "Includes matching wide-leg trousers",
+      "Embroidered chest panel, tone on tone",
+      "Drawstring plus belt-loop waist",
+      "Two hip pockets, one chest pocket",
+      "Great for travel — packs flat"
+    ],
+    "isFeatured": true,
+    "sortOrder": 6
+  },
+  {
+    "slug": "riyadh-emerald-prayer-mat",
+    "name": "Riyadh Emerald Prayer Mat",
+    "tagline": "Plush velvet with gold mihrab arch",
+    "category": "prayer-mat",
+    "gender": "unisex",
+    "price": 18500,
+    "compareAtPrice": 22000,
+    "image": "/images/p-riyadh-mat.jpg",
+    "gallery": [
+      "/images/p-riyadh-mat.jpg",
+      "/images/category-prayermat.jpg"
+    ],
+    "colors": [
+      "Emerald",
+      "Royal Blue"
+    ],
+    "sizes": [
+      "Standard (120 × 80cm)"
+    ],
+    "badge": "Bestseller",
+    "fabric": "Velvet face, memory-foam core, anti-slip backing",
+    "care": "Spot clean with damp cloth, air dry flat.",
+    "description": "The mat our customers gift most. A dense memory-foam core takes the pressure off knees and ankles during long ruku and sujud, while the velvet face carries a gold mihrab arch and geometric border.",
+    "details": [
+      "12mm memory-foam padding",
+      "Anti-slip dotted backing — stays put on tiles",
+      "Gold mihrab arch, woven not printed",
+      "Rolls up with an included cotton strap",
+      "Weight 1.4kg"
+    ],
+    "isFeatured": true,
+    "sortOrder": 7
+  },
+  {
+    "slug": "marwa-ivory-marble-mat",
+    "name": "Marwa Ivory Marble Mat",
+    "tagline": "Marble-inspired print, gold fringe",
+    "category": "prayer-mat",
+    "gender": "unisex",
+    "price": 24000,
+    "compareAtPrice": null,
+    "image": "/images/p-ivory-mat.jpg",
+    "gallery": [
+      "/images/p-ivory-mat.jpg",
+      "/images/category-prayermat.jpg"
+    ],
+    "colors": [
+      "Ivory & Gold"
+    ],
+    "sizes": [
+      "Standard (120 × 80cm)",
+      "Grand (150 × 100cm)"
+    ],
+    "badge": "New arrival",
+    "fabric": "Micro-suede face, latex-free foam core",
+    "care": "Spot clean only, do not machine wash.",
+    "description": "Designed for a calm corner of the home. The ivory ground with soft grey veining keeps the space feeling light, and the gold fringe adds the finishing touch without overpowering a room.",
+    "details": [
+      "Micro-suede face, cool in hot weather",
+      "Available in standard and grand size",
+      "Hand-knotted gold fringe",
+      "Non-slip base for marble and tile floors",
+      "Comes in a rigid gift box"
+    ],
+    "isFeatured": true,
+    "sortOrder": 8
+  },
+  {
+    "slug": "amira-butterfly-abaya",
+    "name": "Amira Butterfly Abaya",
+    "tagline": "Dramatic wing sleeves, whisper-light drape",
+    "category": "abaya",
+    "gender": "female",
+    "price": 36000,
+    "compareAtPrice": 42000,
+    "image": "https://images.pexels.com/photos/13838838/pexels-photo-13838838.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/13838838/pexels-photo-13838838.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-abaya.jpg"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "badge": null,
+    "fabric": "Featherweight chiffon over satin lining",
+    "care": "Hand wash cold, dry flat, steam to refresh.",
+    "description": "The butterfly cut gives you coverage without bulk — panels fall from the elbow to the wrist so the silhouette opens as you walk. A favourite for walima season and for sisters who want movement without compromise.",
+    "details": [
+      "Butterfly sleeve panels, 62cm drop",
+      "Concealed front zip to the waist",
+      "Removable matching belt",
+      "Fully lined in breathable satin",
+      "Model is 168cm wearing size 56"
+    ],
+    "isFeatured": false,
+    "sortOrder": 9
+  },
+  {
+    "slug": "farida-pearl-abaya",
+    "name": "Farida Pearl Abaya",
+    "tagline": "Pearl-button placket for nikah and Eid",
+    "category": "abaya",
+    "gender": "female",
+    "price": 64000,
+    "compareAtPrice": null,
+    "image": "https://images.pexels.com/photos/35150034/pexels-photo-35150034.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/35150034/pexels-photo-35150034.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-abaya.jpg"
+    ],
+    "colors": [
+      "Jet Black"
+    ],
+    "sizes": [
+      "54",
+      "56",
+      "58",
+      "60",
+      "62"
+    ],
+    "badge": "Bridal edit",
+    "fabric": "Italian satin-back crepe with freshwater pearls",
+    "care": "Dry clean only.",
+    "description": "Reserved for the big days. Twenty-two freshwater pearls run down a placket that catches light without shouting, and the fabric has a quiet weight that photographs beautifully. We make fewer than eight Faridas each month.",
+    "details": [
+      "22 freshwater pearl buttons",
+      "Satin-back crepe with matte face",
+      "Detachable hijab-style scarf included",
+      "Tailoring appointment available in Kano",
+      "Limited run: 8 pieces per month"
+    ],
+    "isFeatured": false,
+    "sortOrder": 10
+  },
+  {
+    "slug": "sumayya-kimono-abaya",
+    "name": "Sumayya Kimono Abaya",
+    "tagline": "Striped weave, tie-front, effortless",
+    "category": "abaya",
+    "gender": "female",
+    "price": 29000,
+    "compareAtPrice": 34000,
+    "image": "https://images.pexels.com/photos/33539326/pexels-photo-33539326.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/33539326/pexels-photo-33539326.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+    ],
+    "colors": [
+      "Olive Stripe",
+      "Sand Stripe"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "badge": null,
+    "fabric": "Woven cotton-linen blend",
+    "care": "Machine wash cold, line dry, warm iron.",
+    "description": "A kimono cut in a breathable cotton-linen weave — the piece our customers wear on errands, at halaqas and through the hottest weeks of the year. Tie it, leave it open, or belt it over trousers.",
+    "details": [
+      "Self-tie belt with interior loop",
+      "Deep patch pockets both sides",
+      "Unlined for maximum airflow",
+      "Woven, not printed — stripes will not fade",
+      "Pre-washed to reduce shrinkage"
+    ],
+    "isFeatured": false,
+    "sortOrder": 11
+  },
+  {
+    "slug": "hauwa-royal-abaya",
+    "name": "Hauwa Royal Abaya",
+    "tagline": "High neckline, regal drape, no-fuss closure",
+    "category": "abaya",
+    "gender": "female",
+    "price": 47000,
+    "compareAtPrice": null,
+    "image": "https://images.pexels.com/photos/33448124/pexels-photo-33448124.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/33448124/pexels-photo-33448124.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-abaya.jpg"
+    ],
+    "colors": [
+      "Black",
+      "Emerald"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "badge": "New arrival",
+    "fabric": "Korean satin crepe, double-faced",
+    "care": "Gentle hand wash, hang dry, steam.",
+    "description": "Cut high at the neck and long at the hem, the Hauwa is for the sister who wants full coverage with a modern edge. The double-faced satin crepe resists creasing, so it arrives from the box ready to wear.",
+    "details": [
+      "High funnel neckline with keyhole back",
+      "Side zip hidden in the seam",
+      "Double-faced fabric, no visible lining",
+      "Travel-friendly: shake out and wear",
+      "Length 142cm from shoulder"
+    ],
+    "isFeatured": false,
+    "sortOrder": 12
+  },
+  {
+    "slug": "nusayba-satin-abaya",
+    "name": "Nusayba Satin Abaya",
+    "tagline": "Liquid satin with a scarlet contrast scarf",
+    "category": "abaya",
+    "gender": "female",
+    "price": 52000,
+    "compareAtPrice": 59000,
+    "image": "https://images.pexels.com/photos/33108120/pexels-photo-33108120.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/33108120/pexels-photo-33108120.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-abaya.jpg"
+    ],
+    "colors": [
+      "Black",
+      "Plum"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "badge": null,
+    "fabric": "Heavy duchess satin",
+    "care": "Dry clean recommended, cool iron on reverse.",
+    "description": "Duchess satin with real weight to it, so the Nusayba skims rather than clings. It comes with a contrast scarf in scarlet or plum — style it at the shoulder or let it hang long.",
+    "details": [
+      "Contrast scarf included (scarlet or plum)",
+      "Duchess satin, 320gsm",
+      "Princess seams for a clean line",
+      "Pockets hidden in side seam",
+      "Great for engagements and aqiqah"
+    ],
+    "isFeatured": false,
+    "sortOrder": 13
+  },
+  {
+    "slug": "rashida-pleated-abaya",
+    "name": "Rashida Pleated Abaya",
+    "tagline": "Knife pleats that catch the light",
+    "category": "abaya",
+    "gender": "female",
+    "price": 39000,
+    "compareAtPrice": 45000,
+    "image": "https://images.pexels.com/photos/34957209/pexels-photo-34957209.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/34957209/pexels-photo-34957209.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-abaya.jpg"
+    ],
+    "colors": [
+      "Lavender",
+      "Black"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "badge": null,
+    "fabric": "Pleated georgette",
+    "care": "Hand wash cold, hang to dry, do not iron pleats.",
+    "description": "Knife pleats set permanently into georgette give the Rashida a rippling movement that photographs like nothing else in the collection. Wear it with the matching headscarf for a full look.",
+    "details": [
+      "Permanent heat-set pleats",
+      "Matching headscarf included",
+      "Elasticated back waist for a flexible fit",
+      "Sleeve cuff with shell button",
+      "Pleat depth 3cm"
+    ],
+    "isFeatured": false,
+    "sortOrder": 14
+  },
+  {
+    "slug": "abdulrahman-jubba-jalamia",
+    "name": "Abdulrahman Jubba Jalamia",
+    "tagline": "Full-cut jubba with hand-rolled hem",
+    "category": "jalamia",
+    "gender": "male",
+    "price": 45000,
+    "compareAtPrice": null,
+    "image": "https://images.pexels.com/photos/18686758/pexels-photo-18686758.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/18686758/pexels-photo-18686758.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "White",
+      "Ivory"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": "Jumu'ah edit",
+    "fabric": "Double-layer voile",
+    "care": "Machine wash cold, line dry in shade, steam.",
+    "description": "A generous full-cut jubba in double-layer voile — the extra layer means no show-through, even in bright sunlight. Hand-rolled hems and a soft mandarin collar keep it formal without stiffness.",
+    "details": [
+      "Double-layer voile, fully opaque",
+      "Hand-rolled hem and cuff",
+      "Mandarin collar with hidden button",
+      "Roomy fit — order your usual size",
+      "Made in our Kano atelier"
+    ],
+    "isFeatured": false,
+    "sortOrder": 15
+  },
+  {
+    "slug": "mahmud-moroccan-gandoura",
+    "name": "Mahmud Moroccan Gandoura",
+    "tagline": "Hooded gandoura with pointed sleeves",
+    "category": "jalamia",
+    "gender": "male",
+    "price": 39000,
+    "compareAtPrice": 44000,
+    "image": "https://images.pexels.com/photos/8973189/pexels-photo-8973189.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/8973189/pexels-photo-8973189.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "Blush",
+      "Sand"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": null,
+    "fabric": "Brushed cotton twill",
+    "care": "Machine wash cold, tumble low, warm iron.",
+    "description": "Inspired by Fes tailoring: a soft hood, pointed sleeves and a straight fall to the ankle. The brushed twill has a matte surface that hides creases, which makes the Mahmud our bestseller for groomsmen parties.",
+    "details": [
+      "Soft structured hood",
+      "Pointed Moroccan sleeve",
+      "Matte brushed twill, crease-resistant",
+      "Group orders: 5+ pieces at trade price",
+      "Optional embroidery on request"
+    ],
+    "isFeatured": false,
+    "sortOrder": 16
+  },
+  {
+    "slug": "yusuf-boutique-thobe",
+    "name": "Yusuf Boutique Thobe",
+    "tagline": "Slim-fit thobe for the office and taraweeh",
+    "category": "jalamia",
+    "gender": "male",
+    "price": 26000,
+    "compareAtPrice": 31000,
+    "image": "https://images.pexels.com/photos/38879784/pexels-photo-38879784.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/38879784/pexels-photo-38879784.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": null,
+    "fabric": "Poly-cotton poplin, wrinkle resistant",
+    "care": "Machine wash warm, tumble dry low.",
+    "description": "A slimmer, shorter-hemmed thobe cut for men who want something sharper than the traditional full cut. Wrinkle-resistant poplin means it survives a week of travel in a suitcase.",
+    "details": [
+      "Slim fit, tapered sleeve",
+      "Wrinkle-resistant finish",
+      "Chest pocket with pen slot",
+      "Available in white and sky blue",
+      "Hem to mid-calf"
+    ],
+    "isFeatured": false,
+    "sortOrder": 17
+  },
+  {
+    "slug": "ibrahim-grand-jubba",
+    "name": "Ibrahim Grand Jubba",
+    "tagline": "Ceremonial jubba with tonal embroidery",
+    "category": "jalamia",
+    "gender": "male",
+    "price": 55000,
+    "compareAtPrice": null,
+    "image": "https://images.pexels.com/photos/34171704/pexels-photo-34171704.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/34171704/pexels-photo-34171704.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "Navy",
+      "Emerald"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": "Hand-finished",
+    "fabric": "Wool-blend suiting with silk embroidery",
+    "care": "Dry clean only.",
+    "description": "Our most formal jalamia — a wool-blend jubba with tonal silk embroidery across the chest and cuffs. Built for walima, naming ceremonies and Eid mornings when you want to look unquestionably put together.",
+    "details": [
+      "Silk embroidery, tone on tone",
+      "Fully lined body and sleeves",
+      "Concealed placket, no visible buttons",
+      "Made to measure available",
+      "Allow 10 days for made-to-measure"
+    ],
+    "isFeatured": false,
+    "sortOrder": 18
+  },
+  {
+    "slug": "layla-ladies-jalamia",
+    "name": "Layla Ladies Jalamia",
+    "tagline": "Light cotton kaftan for long summer days",
+    "category": "jalamia",
+    "gender": "female",
+    "price": 26000,
+    "compareAtPrice": null,
+    "image": "https://images.pexels.com/photos/30410021/pexels-photo-30410021.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/30410021/pexels-photo-30410021.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "White",
+      "Blush"
+    ],
+    "sizes": [
+      "52",
+      "54",
+      "56",
+      "58"
+    ],
+    "badge": null,
+    "fabric": "Breathable cotton voile",
+    "care": "Machine wash cold, line dry, warm iron.",
+    "description": "A simple, unlined cotton voile kaftan in white or blush — the piece you throw on over everything in April. Soft enough to sleep in, neat enough for the masjid.",
+    "details": [
+      "Unlined cotton voile, fully opaque in white",
+      "Round neckline with back button",
+      "Three-quarter sleeve with cuff",
+      "Two side seam pockets",
+      "Hem falls below the ankle"
+    ],
+    "isFeatured": false,
+    "sortOrder": 19
+  },
+  {
+    "slug": "bilal-everyday-mens-abaya",
+    "name": "Bilal Everyday Men's Abaya",
+    "tagline": "The workhorse: wash it forty times, it still looks pressed",
+    "category": "abaya",
+    "gender": "male",
+    "price": 29000,
+    "compareAtPrice": 34000,
+    "image": "https://images.pexels.com/photos/7129611/pexels-photo-7129611.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/7129611/pexels-photo-7129611.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-jalamia.jpg"
+    ],
+    "colors": [
+      "White",
+      "Stone"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "badge": null,
+    "fabric": "Wrinkle-resistant poly-cotton poplin",
+    "care": "Machine wash warm, tumble dry low, no ironing needed.",
+    "description": "Cut slightly slimmer than the Umar and made in a poplin that survives a washing machine and a suitcase. Most of our customers own two — one on, one in the wash.",
+    "details": [
+      "Wrinkle-resistant: shake and wear",
+      "Slimmer cut through the body",
+      "Chest pocket with pen slot",
+      "Reinforced side seams",
+      "Hem to the ankle bone"
+    ],
+    "isFeatured": false,
+    "sortOrder": 20
+  },
+  {
+    "slug": "safa-velvet-kaaba-mat",
+    "name": "Safa Velvet Kaaba Mat",
+    "tagline": "Black velvet, gold calligraphy border",
+    "category": "prayer-mat",
+    "gender": "unisex",
+    "price": 32000,
+    "compareAtPrice": null,
+    "image": "https://images.pexels.com/photos/20430054/pexels-photo-20430054.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/20430054/pexels-photo-20430054.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-prayermat.jpg"
+    ],
+    "colors": [
+      "Black & Gold"
+    ],
+    "sizes": [
+      "Standard (120 × 80cm)"
+    ],
+    "badge": "Limited",
+    "fabric": "Heavy velvet with woven gold thread border",
+    "care": "Dry clean or professional spot clean.",
+    "description": "A statement piece for the family home. Heavy black velvet with a woven gold border in a pattern drawn from the kiswah, and a deep foam core that stays comfortable through taraweeh.",
+    "details": [
+      "Heavy 400gsm velvet face",
+      "Woven gold-thread border",
+      "16mm premium foam core",
+      "Numbered edition — 60 pieces only",
+      "Includes protective storage bag"
+    ],
+    "isFeatured": false,
+    "sortOrder": 21
+  },
+  {
+    "slug": "hajara-travel-prayer-mat",
+    "name": "Hajara Travel Prayer Mat",
+    "tagline": "Folds to the size of a paperback",
+    "category": "prayer-mat",
+    "gender": "unisex",
+    "price": 9500,
+    "compareAtPrice": 12000,
+    "image": "https://images.pexels.com/photos/36212000/pexels-photo-36212000.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/36212000/pexels-photo-36212000.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-prayermat.jpg"
+    ],
+    "colors": [
+      "Forest Green",
+      "Sand"
+    ],
+    "sizes": [
+      "Compact (100 × 65cm)"
+    ],
+    "badge": null,
+    "fabric": "Quick-dry microfibre, water-resistant base",
+    "care": "Machine wash cold, hang dry in minutes.",
+    "description": "Folds down small enough for a handbag or laptop sleeve, dries in minutes, and has a water-resistant base so you can pray on damp grass or a tiled airport floor without soaking through.",
+    "details": [
+      "Folds to 20 × 15cm",
+      "Quick-dry microfibre face",
+      "Water-resistant rubberised base",
+      "Built-in compass pouch for qibla direction",
+      "Weighs only 320g"
+    ],
+    "isFeatured": false,
+    "sortOrder": 22
+  },
+  {
+    "slug": "masjid-bulk-mat-set",
+    "name": "Masjid Bulk Mat Set (10)",
+    "tagline": "Trade pricing for masjid committees",
+    "category": "prayer-mat",
+    "gender": "unisex",
+    "price": 145000,
+    "compareAtPrice": 165000,
+    "image": "https://images.pexels.com/photos/32551912/pexels-photo-32551912.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "gallery": [
+      "https://images.pexels.com/photos/32551912/pexels-photo-32551912.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+      "/images/category-prayermat.jpg"
+    ],
+    "colors": [
+      "Deep Red",
+      "Emerald",
+      "Royal Blue"
+    ],
+    "sizes": [
+      "Standard (120 × 80cm)"
+    ],
+    "badge": "Bulk order",
+    "fabric": "Wool-blend masjid carpet tile",
+    "care": "Vacuum weekly, professional clean yearly.",
+    "description": "Ten heavy-duty masjid-grade mats with a dense wool-blend face, built for daily congregational use. Masjid committees and Islamic schools get trade pricing plus free delivery anywhere in Nigeria.",
+    "details": [
+      "Set of 10 mats, one colourway",
+      "Dense wool-blend face, 12mm pile",
+      "Flame-retardant treated",
+      "Free nationwide delivery on this set",
+      "Custom size and colour on request"
+    ],
+    "isFeatured": false,
+    "sortOrder": 23
+  }
+]

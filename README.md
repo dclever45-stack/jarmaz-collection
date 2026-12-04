@@ -81,10 +81,45 @@ rotating brass seal, line-mask headline reveals, marquee ribbons, scroll reveals
 two-column layouts, count-up statistics, snap testimonial carousel, cart drawer with a
 free-delivery progress bar and film grain. All motion is disabled under `prefers-reduced-motion`.
 
-## Deploying
+## Permanent URL — deploy in 60 seconds
 
-The app is server-rendered (`force-dynamic`) and needs a reachable PostgreSQL instance — it will
-not run on static hosting. Any Node host works (Vercel, Railway, Render, Fly.io, a VPS with
-`npm run build && npm run start`). Set `DATABASE_URL` and (optionally) `ADMIN_CODE` in the host's
-environment, then run `npx drizzle-kit push && node scripts/seed.mjs` once against the live
-database.
+The app is server-rendered (`force-dynamic`) and needs a reachable PostgreSQL instance, so it
+cannot run on GitHub Pages. Deploy it to any Node host and you get a permanent public URL:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdclever45-stack%2Fjarmaz-collection)
+
+1. **Database** — create a free Postgres at [neon.tech](https://neon.tech) (or Supabase / Railway)
+   and copy its connection string.
+2. **Deploy** — click the button above (or *Add New → Project* in Vercel and import this repo).
+   Add two environment variables:
+   * `DATABASE_URL` — the connection string from step 1
+   * `ADMIN_CODE` — your studio passcode (defaults to `jarmaz2026`)
+3. **Bootstrap once** — open this in a browser, replacing the code with your `ADMIN_CODE`:
+   ```
+   https://<your-project>.vercel.app/api/setup?code=<ADMIN_CODE>
+   ```
+   It creates any missing tables and upserts the full 23-piece catalogue. It is idempotent and
+   never deletes orders or messages, so you can re-run it after changing `scripts/catalogue.json`.
+4. **Done** — the shop is live at `https://<your-project>.vercel.app`, the owner dashboard at
+   `/studio`, and the permanent dashboard link is
+   `https://<your-project>.vercel.app/api/studio/login?code=<ADMIN_CODE>`.
+
+### Self-hosting instead
+
+```bash
+npm run build
+DATABASE_URL=postgresql://… ADMIN_CODE=… npm run start
+curl "https://your-domain/api/setup?code=<ADMIN_CODE>"   # creates tables + seeds
+```
+
+Any Node host works: Railway, Render, Fly.io, a VPS behind nginx, Docker, etc.
+
+## Scripts
+
+| Command                        | Purpose                                             |
+| ------------------------------ | --------------------------------------------------- |
+| `npm run dev`                  | Development server on `http://localhost:3000`       |
+| `npm run build` / `npm start`  | Production build and server                         |
+| `npx drizzle-kit push`         | Apply the schema to `DATABASE_URL` (local dev)      |
+| `node scripts/seed.mjs`        | Upsert the catalogue from `scripts/catalogue.json`  |
+| `GET /api/setup?code=…`        | Same thing over HTTP, for remote/managed databases   |
