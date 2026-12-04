@@ -6,6 +6,11 @@
 
 A full-stack Next.js website for JARMAZ COLLECTION — an Islamic fashion boutique based in Kano, Nigeria, selling men's and women's Abayas, Jalamias (Thobes/Jubbas), and luxury prayer mats.
 
+## 🚀 Quick Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/dclever45-stack/jarmaz-collection)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdclever45-stack%2Fjarmaz-collection&project-name=jarmaz-collection&repository-name=jarmaz-collection)
+
 ## ✨ Features
 
 - 🧕 **Women's Abayas** — Premium nida, chiffon, and embroidered designs
