@@ -38,5 +38,9 @@ lerna-debug.log*
 *.swp
 *.swo
 
+# Build/source archives (delivery only)
+public/jarmaz-collection-*.tar.gz
+public/jarmaz-collection-*.bundle
+
 # Misc
 .turbo/
